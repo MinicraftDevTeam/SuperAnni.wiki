@@ -10,4 +10,4 @@ lepsimi kitmy na
 Letajicich ostrovech!
 _________________________________
 SuperAnni si muzes zahrat na serveru:
-play.Minicraft.cz
+play.Minicraft.cz (http://minicraft.cz)
