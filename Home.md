@@ -1,5 +1,6 @@
 ### Vítej na SuperAnni wiki!
 Aktualni verze pluginu: **3.5**
+Posledni update: **20.6.2016**
 _________________________________
 Nebaví te klasické Annihilation?
 Zahraj si SuperAnnihilation s
